@@ -1,0 +1,5 @@
+V4.1 — hasil pengujian
+11/11 unit test kriptografi lulus.
+Chromium DOM + binding ke API Python lokal: generate keys, pemilihan/hapus file, batch 5 format enkripsi/dekripsi, ZIP cocok byte-for-byte, navigasi Riwayat/Pengaturan, toggle tema, viewport 390 px dan tanpa JS error: PASS.
+Browser localhost langsung belum diuji dalam lingkungan ini; uji di Windows pengguna masih diperlukan.
+Backend app.py dan crypto_core.py tidak berubah dari V4.

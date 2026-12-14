@@ -1,0 +1,22 @@
+test_audio (test_crypto.TestRSA.test_audio) ... ok
+test_image (test_crypto.TestRSA.test_image) ... ok
+test_limit (test_crypto.TestRSA.test_limit) ... ok
+test_no_overwrite (test_crypto.TestRSA.test_no_overwrite) ... ok
+test_over_limit (test_crypto.TestRSA.test_over_limit) ... ok
+test_pdf (test_crypto.TestRSA.test_pdf) ... ok
+test_tamper (test_crypto.TestRSA.test_tamper) ... ok
+test_text (test_crypto.TestRSA.test_text) ... ok
+test_video (test_crypto.TestRSA.test_video) ... ok
+test_wrong_key (test_crypto.TestRSA.test_wrong_key) ... ok
+test_wrong_password (test_crypto.TestRSA.test_wrong_password) ... ok
+test_launcher_lifecycle_and_api (test_desktop.TestDesktop.test_launcher_lifecycle_and_api) ... ok
+test_cancel_dialog (test_desktop_save.TestNativeSave.test_cancel_dialog) ... ok
+test_incomplete_and_cancelled_transfer (test_desktop_save.TestNativeSave.test_incomplete_and_cancelled_transfer) ... ok
+test_no_overwrite (test_desktop_save.TestNativeSave.test_no_overwrite) ... ok
+test_save_bytes (test_desktop_save.TestNativeSave.test_save_bytes) ... ok
+test_wrong_token_and_origin (test_desktop_save.TestNativeSave.test_wrong_token_and_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.413s
+
+OK

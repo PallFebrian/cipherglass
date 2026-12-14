@@ -1,0 +1,3 @@
+cara run GUI kripto
+
+.\.venv\Scripts\python.exe desktop.py

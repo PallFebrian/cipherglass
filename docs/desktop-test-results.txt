@@ -1,0 +1,23 @@
+CipherGlass Desktop - pengujian Linux
+
+test_audio (test_crypto.TestRSA.test_audio) ... ok
+test_image (test_crypto.TestRSA.test_image) ... ok
+test_limit (test_crypto.TestRSA.test_limit) ... ok
+test_no_overwrite (test_crypto.TestRSA.test_no_overwrite) ... ok
+test_over_limit (test_crypto.TestRSA.test_over_limit) ... ok
+test_pdf (test_crypto.TestRSA.test_pdf) ... ok
+test_tamper (test_crypto.TestRSA.test_tamper) ... ok
+test_text (test_crypto.TestRSA.test_text) ... ok
+test_video (test_crypto.TestRSA.test_video) ... ok
+test_wrong_key (test_crypto.TestRSA.test_wrong_key) ... ok
+test_wrong_password (test_crypto.TestRSA.test_wrong_password) ... ok
+test_launcher_lifecycle_and_api (test_desktop.TestDesktop.test_launcher_lifecycle_and_api) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.484s
+
+OK
+
+Identik byte-for-byte dengan V4.1: app.py, crypto_core.py, web/index.html, web/style.css, web/ui.js
+Launcher diuji dengan FakeWebView dan server HTTP loopback nyata, termasuk autentikasi token, generate key, lima format file, hash dan penghentian server.
+Native Windows WebView2, drag-and-drop, dan dialog penyimpanan belum diuji.
